@@ -1,0 +1,15 @@
+{
+  "name": "vercel-youtube-transcript-cleaner",
+  "version": "1.0.0",
+  "description": "Zero-API-key Vercel app that fetches public YouTube captions from a video link and outputs a clean, bloat-free transcript.",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "youtube-transcript": "^1.2.1"
+  },
+  "scripts": {
+    "test": "node --test tests/cleaner.test.js"
+  }
+}
